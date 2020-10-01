@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Veer Kalantri</h1>
+<h1 align="center">Hola 👋, I'm Veer Kalantri</h1>
 <h3 align="center">A passionate freelance developer from India</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=mads5" alt="mads5" /> </p>
